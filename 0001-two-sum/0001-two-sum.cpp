@@ -1,11 +1,16 @@
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
-        for (int i = 0; i < nums.size(); i++){
-            for (int j = nums.size() - 1; j > i; j--){
-                if (nums[i] + nums[j] == target){
-                    cout << "[" << nums[i] << "," << nums[j] << "]" << endl; 
-                    return {i, j};
+        vector<pair<int, int>> indexed;
+        for (int i = 0; i < nums.size(); i++) {
+            indexed.push_back({nums[i], i});
+        }
+        sort(indexed.begin(), indexed.end());
+
+        for (int j = 0; j < nums.size(); j++){
+            for (int k = nums.size() - 1; k > j; k--){
+                if (nums[j] + nums[k] == target){
+                    return {j, k};
                 }
             }
         }
