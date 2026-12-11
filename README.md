@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0014-longest-common-prefix) |
+| [0035-search-insert-position](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0088-merge-sorted-array) |
 | [0705-design-hashset](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0705-design-hashset) |
@@ -57,4 +58,8 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0014-longest-common-prefix) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->
