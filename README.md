@@ -5,6 +5,7 @@
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0014-longest-common-prefix) |
 | [0066-plus-one](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0088-merge-sorted-array) |
 | [0705-design-hashset](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0705-design-hashset) |
@@ -48,7 +49,12 @@
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0344-reverse-string) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
