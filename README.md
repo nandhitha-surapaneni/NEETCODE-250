@@ -9,12 +9,14 @@
 | [0035-search-insert-position](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0088-merge-sorted-array) |
+| [0268-missing-number](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0268-missing-number) |
 | [0705-design-hashset](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0706-design-hashmap) |
 ## Hash Table
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0268-missing-number) |
 | [0705-design-hashset](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0706-design-hashmap) |
 ## Linked List
@@ -43,10 +45,12 @@
 | ------- |
 | [0088-merge-sorted-array](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0268-missing-number) |
 ## Math
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0066-plus-one) |
+| [0268-missing-number](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0268-missing-number) |
 ## String
 |  |
 | ------- |
@@ -62,9 +66,14 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0035-search-insert-position) |
+| [0268-missing-number](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0268-missing-number) |
 | [0374-guess-number-higher-or-lower](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0374-guess-number-higher-or-lower) |
 ## Interactive
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0374-guess-number-higher-or-lower) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
