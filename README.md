@@ -27,6 +27,7 @@
 | [0206-reverse-linked-list](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0206-reverse-linked-list) |
 | [0705-design-hashset](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0706-design-hashmap) |
+| [0876-middle-of-the-linked-list](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0876-middle-of-the-linked-list) |
 ## Design
 |  |
 | ------- |
@@ -44,6 +45,7 @@
 | [0125-valid-palindrome](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0344-reverse-string) |
+| [0876-middle-of-the-linked-list](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0876-middle-of-the-linked-list) |
 ## Sorting
 |  |
 | ------- |
