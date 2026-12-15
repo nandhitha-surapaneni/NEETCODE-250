@@ -13,6 +13,7 @@
 | [0268-missing-number](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0268-missing-number) |
 | [0705-design-hashset](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0706-design-hashmap) |
+| [0977-squares-of-a-sorted-array](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0977-squares-of-a-sorted-array) |
 | [1480-running-sum-of-1d-array](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/1480-running-sum-of-1d-array) |
 ## Hash Table
 |  |
@@ -49,12 +50,14 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0876-middle-of-the-linked-list) |
+| [0977-squares-of-a-sorted-array](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0268-missing-number) |
+| [0977-squares-of-a-sorted-array](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0977-squares-of-a-sorted-array) |
 ## Math
 |  |
 | ------- |
