@@ -24,6 +24,7 @@
 |  |
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0206-reverse-linked-list](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0206-reverse-linked-list) |
 | [0705-design-hashset](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0706-design-hashmap) |
 ## Design
@@ -104,4 +105,8 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0145-binary-tree-postorder-traversal) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
