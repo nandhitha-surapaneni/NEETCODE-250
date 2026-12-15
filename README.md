@@ -29,6 +29,7 @@
 | [0705-design-hashset](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0706-design-hashmap) |
 | [0876-middle-of-the-linked-list](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0876-middle-of-the-linked-list) |
+| [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Design
 |  |
 | ------- |
@@ -58,6 +59,7 @@
 | ------- |
 | [0066-plus-one](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0268-missing-number) |
+| [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## String
 |  |
 | ------- |
@@ -112,4 +114,8 @@
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0206-reverse-linked-list) |
+## Number Theory
+|  |
+| ------- |
+| [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 <!---LeetCode Topics End-->
