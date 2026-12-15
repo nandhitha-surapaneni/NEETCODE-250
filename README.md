@@ -9,6 +9,7 @@
 | [0035-search-insert-position](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0088-merge-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0268-missing-number) |
 | [0705-design-hashset](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0706-design-hashmap) |
@@ -39,6 +40,7 @@
 | ------- |
 | [0088-merge-sorted-array](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0125-valid-palindrome) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0344-reverse-string) |
 ## Sorting
 |  |
@@ -66,6 +68,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0035-search-insert-position) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0268-missing-number) |
 | [0374-guess-number-higher-or-lower](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0374-guess-number-higher-or-lower) |
 ## Interactive
