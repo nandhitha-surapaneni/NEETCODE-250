@@ -64,6 +64,7 @@
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0007-reverse-integer) |
 | [0066-plus-one](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0268-missing-number) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
