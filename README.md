@@ -10,6 +10,7 @@
 | [0016-3sum-closest](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0016-3sum-closest) |
 | [0035-search-insert-position](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0268-missing-number) |
@@ -50,6 +51,7 @@
 | ------- |
 | [0015-3sum](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -61,6 +63,7 @@
 | ------- |
 | [0015-3sum](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0268-missing-number) |
@@ -140,4 +143,12 @@
 |  |
 | ------- |
 | [0713-subarray-product-less-than-k](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0713-subarray-product-less-than-k) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
