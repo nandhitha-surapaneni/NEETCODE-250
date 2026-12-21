@@ -17,6 +17,7 @@
 | [0088-merge-sorted-array](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0268-missing-number) |
+| [0485-max-consecutive-ones](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0485-max-consecutive-ones) |
 | [0705-design-hashset](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0706-design-hashmap) |
 | [0713-subarray-product-less-than-k](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0713-subarray-product-less-than-k) |
