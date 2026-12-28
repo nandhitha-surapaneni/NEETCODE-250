@@ -14,6 +14,7 @@
 | [0075-sort-colors](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0088-merge-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0485-max-consecutive-ones) |
@@ -178,4 +179,8 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0020-valid-parentheses) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
