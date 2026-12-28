@@ -3,6 +3,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0015-3sum) |
@@ -24,6 +25,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0001-two-sum) |
 | [0242-valid-anagram](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0268-missing-number) |
 | [0705-design-hashset](https://github.com/nandhitha-surapaneni/NEETCODE-250/tree/master/0705-design-hashset) |
